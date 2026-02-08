@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Question 💕</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="hearts-container" id="hearts"></div>
+
+    <div class="main-container" id="questionContainer">
+        <div class="heart-icon">💝</div>
+        <h1 class="question">Will you be my Valentine?</h1>
+        <p class="subtitle">Please choose wisely... 💕</p>
+
+        <div class="buttons-container">
+            <button class="btn yes-btn" id="yesBtn">Yes! 💖</button>
+            <button class="btn no-btn" id="noBtn">No</button>
+        </div>
+    </div>
+
+    <div class="success-container" id="successContainer">
+        <div class="success-content">
+            <h1 class="success-title">Yay! 🎉💕</h1>
+            <p class="success-text">I knew you'd say yes!</p>
+            <div class="image-container">
+                <img src="assets/loveimage.png" alt="Our Love" id="loveImage"
+                    onerror="this.style.display='none'; document.getElementById('imagePlaceholder').style.display='flex';">
+                <div class="image-placeholder" id="imagePlaceholder">
+                    <span>💑</span>
+                    <p>Add your special image here!<br><small>(Replace "your-image.jpg")</small></p>
+                </div>
+            </div>
+            <div class="floating-hearts">
+                <span>💖</span><span>💕</span><span>💗</span><span>💓</span><span>💝</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
